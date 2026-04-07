@@ -1,0 +1,16 @@
+# Maven
+demo/target/
+**/target/
+
+# Dữ liệu chạy app (tạo tại thư mục làm việc)
+rooms.json
+demo/rooms.json
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Cursor / VS Code (local)
+.cursor/

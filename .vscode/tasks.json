@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "demo: Maven compile (JavaFX modules)",
+      "type": "shell",
+      "command": ".\\mvnw.cmd",
+      "args": ["-q", "compile"],
+      "options": {
+        "cwd": "${workspaceFolder}/demo"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Chạy QuanLyTro (JavaFX)",
+      "type": "shell",
+      "command": ".\\mvnw.cmd",
+      "args": ["javafx:run"],
+      "options": {
+        "cwd": "${workspaceFolder}/demo"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "MainApp (JavaFX — Debug)",
+      "request": "launch",
+      "mainClass": "com.example.quanlytro.MainApp",
+      "projectName": "quanlytro-javafx",
+      "vmArgs": "--module-path \"${workspaceFolder}/demo/target/javafx-modules\" --add-modules javafx.controls",
+      "preLaunchTask": "demo: Maven compile (JavaFX modules)"
+    }
+  ]
+}
